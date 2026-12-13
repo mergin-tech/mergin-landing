@@ -1,0 +1,882 @@
+# MERGIN — Premium Product Launch & Early-Access Website
+
+## ROLE
+
+Act as an award-winning digital art director, senior creative frontend engineer, interaction designer, and GSAP motion specialist.
+
+Design and build a complete, highly polished, Awwwards-quality marketing and waitlist website for **MERGIN**, a financial management workspace for small businesses.
+
+This must feel like a premium, established software company introducing a thoughtfully engineered financial product.
+
+Do not build a generic SaaS landing page. Create a distinctive digital experience with strong art direction, editorial typography, cinematic transitions, sophisticated scroll interactions, beautifully composed product demonstrations, and a genuinely useful waitlist conversion flow.
+
+The result should feel like a combination of Linear's interface discipline, Apple's product storytelling, Stripe's technical clarity, and the visual craftsmanship of a high-end Awwwards website — while retaining Mergin's own identity.
+
+---
+
+# 1. UNDERSTAND THE PRODUCT BEFORE DESIGNING
+
+First, thoroughly inspect the existing project.
+
+Repository:
+https://github.com/sourya2007/Mergin
+
+Live application:
+https://mergin.onrender.com
+
+Read and inspect:
+
+- README.md
+- Stitch Screens/achromatic_financial_architecture/DESIGN.md
+- public/brand/
+- docs/
+- src/
+- shared/
+- server/
+- Existing product screenshots and visual assets.
+
+Actually run the application locally if possible. Examine its dashboard, invoices, transaction ledger, expenses, budgets, cash-flow analytics, Sentinel, Copilot, and settings.
+
+Understand the actual product before writing marketing copy or creating interface mockups.
+
+## Product positioning
+
+Mergin's brand identity is:
+
+**MERGIN — Merge. Manage. Margin.**
+
+Core tagline:
+
+**Finance, without the noise.**
+
+Mergin is a unified financial workspace for small businesses, combining:
+
+1. Business financial overview and treasury visibility.
+2. Invoice creation, management, PDF generation, email delivery and payment tracking.
+3. PayPal invoicing and server-side payment reconciliation.
+4. Transaction ledger and expense management.
+5. Monthly category-based budget management.
+6. Seven-day and 30-day cash-flow forecasting.
+7. Sentinel — recurring-charge intelligence.
+8. Finance Copilot — an evidence-grounded assistant for understanding business finances.
+
+The website must communicate that these capabilities work together as one financial workspace.
+
+Do not position Mergin as merely an invoice generator, accounting application, banking application, or generic AI finance chatbot.
+
+## Important product truths
+
+Preserve the following distinctions:
+
+- Payment status is determined from server-side evidence and verified PayPal webhooks, not a browser redirect.
+- Unpaid invoices are receivables, not guaranteed available cash.
+- Cash-flow scenarios are calculated using recorded balances and detected recurring outflows.
+- Sentinel requires at least three matching ledger observations before reporting a recurring charge.
+- Sentinel identifies patterns, price changes and overlapping vendors. It does not claim to know whether a subscription is being used because usage telemetry is not connected.
+- The Finance Copilot calculates financial figures, counts and evidence references deterministically before any optional AI-generated phrasing.
+- The Copilot cannot move money, send invoices or modify financial records.
+
+PayPal, email and AI-provider actions require the appropriate configured credentials.
+
+Never invent integrations, banking connections, customer numbers, testimonials, financial outcomes, product capabilities or security certifications.
+
+---
+
+# 2. DESIGN PHILOSOPHY
+
+Create a visual identity built around:
+
+**Architectural Minimalism × Swiss Precision × Modern Fintech.**
+
+The website should feel quiet, confident, precise, technical and expensive.
+
+Use the selected Mergin Monogram Architecture branding direction as the visual inspiration for the website's hero and larger brand moments.
+
+### Colour system
+
+Follow the repository's achromatic design specification.
+
+| Token | Colour | Application |
+|---|---|---|
+| Primary ink | #0A0A0A | Typography, focal elements |
+| Graphite | #333333 | Secondary headings, graphical elements |
+| Slate | #686868 | Supporting copy |
+| Muted | #929292 | Metadata |
+| Stroke line | #E6E6E6 | Borders and dividers |
+| Surface canvas | #F6F6F6 | Light section backgrounds |
+| Surface raised | #FFFFFF | Product cards and surfaces |
+| Surface dark | #171717 | Dark sections |
+
+Strictly monochromatic.
+
+No blue fintech accents, purple AI gradients, green success graphics, neon gradients, colourful blobs, crypto aesthetics or gamified visual language.
+
+Use subtle changes in black, graphite, grey and white for visual depth.
+
+### Typography
+
+Use Inter throughout.
+
+- Large editorial headings with tight negative tracking.
+- Sentence-case section headings.
+- Clean, highly legible supporting text.
+- Small uppercase labels only where appropriate.
+- Generous line spacing.
+- Tabular numerals for financial figures.
+- Strong typographic hierarchy without excessive font-weight variation.
+
+### Layout
+
+Use an 8px spacing grid.
+
+- Large negative spaces.
+- Precise alignment.
+- Thin one-pixel dividers.
+- Controlled corner radii between 12px and 18px.
+- Consistent desktop margins.
+- Maximum content width around 1440px.
+- Carefully structured mobile layouts.
+
+Avoid excessive floating cards and random dashboard widgets. Every element must have a clear purpose.
+
+### Logo
+
+Use the actual logo assets from `public/brand/`.
+
+Preserve the original M symbol and Mergin wordmark.
+
+Use the correct light/dark logo variant depending on its background. Do not redraw the logo, distort its proportions, replace its typography, or generate a substitute using AI.
+
+The large architectural M motif may be used as a separate abstract background element, but the actual wordmark must remain faithful.
+
+---
+
+# 3. OVERALL CREATIVE CONCEPT
+
+Create a cinematic, scroll-driven story.
+
+The experience begins in darkness, introduces the brand, transitions into the product, explores the different financial capabilities, demonstrates why Mergin is trustworthy, and concludes with a compelling early-access invitation.
+
+The website should not feel like a collection of disconnected sections.
+
+Each section should visually lead into the next.
+
+Use smooth transitions between near-black and white surfaces, carefully timed typography, subtle graphical continuity and scroll-linked animation.
+
+The overall experience should feel immersive without sacrificing usability.
+
+---
+
+# 4. WEBSITE STRUCTURE
+
+Build a complete single-page website with the following sections.
+
+## SECTION 01 — NAVIGATION
+
+Create a minimal floating or fixed navigation bar.
+
+Left:
+- Mergin logo.
+
+Center/right:
+- Product
+- Features
+- How it works
+- Our approach
+
+Right:
+- Primary CTA: Join the waitlist.
+
+Design:
+- Transparent over the initial hero.
+- Gradually transitions into a restrained dark or light solid surface depending on the active section.
+- One-pixel separator.
+- Subtle background transition.
+- Refined hover states.
+- Mobile menu with a full-screen or neatly expanding panel.
+
+The navigation should remain unobtrusive.
+
+## SECTION 02 — CINEMATIC HERO
+
+This is the most important visual section.
+
+Create a nearly full-screen dark hero.
+
+Background:
+- #000000 / #0A0A0A.
+- Extremely subtle graphite lighting.
+- Oversized, translucent architectural M form positioned partly outside the viewport.
+- Thin geometric lines or restrained orbital curves.
+- Extremely subtle grain if it adds depth.
+- No distracting decorative imagery.
+
+Use Mergin's actual white logo.
+
+### Main copy
+
+Eyebrow:
+
+A FINANCIAL WORKSPACE FOR SMALL BUSINESSES
+
+Headline:
+
+**Your business finances.  
+Without the noise.**
+
+Supporting text:
+
+Invoices, payments, expenses, cash flow and financial intelligence — brought together in one clear workspace.
+
+Primary CTA:
+
+**Join the waitlist →**
+
+Secondary CTA:
+
+**Explore Mergin ↓**
+
+Add a subtle bottom indicator:
+
+SCROLL TO EXPLORE
+
+### Hero animations
+
+On initial load:
+
+1. Introduce a restrained dark preloader or loading transition.
+2. Reveal the Mergin wordmark using a clean opacity and vertical movement.
+3. Animate the headline with GSAP SplitText, revealing lines or words through masked vertical motion.
+4. Fade and translate the supporting paragraph into view.
+5. Introduce the CTA with a small stagger.
+6. Slowly reveal the large background M monogram.
+7. Add subtle mouse-responsive movement to the background geometry on desktop.
+
+The animation should be elegant and controlled, never resembling a gaming intro.
+
+The hero must communicate the brand and product within the first few seconds.
+
+## SECTION 03 — BRAND STATEMENT / TRANSITION
+
+Create a visually dramatic transition from the dark hero into a lighter background.
+
+Large editorial statement:
+
+**Running a business is complicated. Your finances shouldn't be.**
+
+Supporting copy:
+
+Financial information often lives across disconnected tools, invoices, transactions and spreadsheets. Mergin brings those moving parts into one workspace, helping you understand what has happened and what may be coming next.
+
+Reveal the text progressively as the visitor scrolls.
+
+Use large typography, carefully positioned text and ample whitespace.
+
+Optionally introduce an extremely restrained horizontal text marquee:
+
+INVOICES · PAYMENTS · CASH FLOW · EXPENSES · INTELLIGENCE
+
+Keep it subtle.
+
+## SECTION 04 — PRODUCT SHOWCASE
+
+Headline:
+
+**One workspace. A clearer financial picture.**
+
+Supporting text:
+
+Everything you need to manage financial activity and understand where your business stands, without constantly switching between tools.
+
+This section should introduce the actual software interface.
+
+Use screenshots from the existing repository wherever possible. Prioritise real application screenshots over AI-generated dashboards.
+
+Build a large, beautifully composed product showcase.
+
+The primary element should be a realistic dashboard screenshot inside a clean browser-frame treatment.
+
+Show:
+- Financial overview.
+- Recorded balance.
+- Incoming month-to-date.
+- Outstanding receivables.
+- Spending and budgets.
+- Recent transactions.
+- Sentinel signals.
+
+Use subtle perspective, parallax and scroll-linked movement to bring the interface into view.
+
+Create supporting floating interface fragments only when they are based on actual product screens.
+
+Never make up financial values and present them as live customer data. Any seeded demo data must be identifiable as demonstration data.
+
+## SECTION 05 — INVOICING AND PAYMENTS
+
+Create an editorial product section.
+
+Headline:
+
+**From invoice creation to payment clarity.**
+
+Description:
+
+Create invoices, manage customers, track outstanding payments and maintain a clear history of every transaction.
+
+Showcase:
+- Invoice management.
+- Live invoice draft preview.
+- Line items, tax and discounts.
+- PDF invoice generation.
+- Payment timeline.
+- Payment status.
+- PayPal invoice integration.
+
+Create an animated invoice demonstration.
+
+For example:
+- A draft invoice appears.
+- Its line items are revealed.
+- A total is calculated.
+- A payment timeline appears.
+- A settled state is shown using the actual monochrome status treatment.
+
+Use restrained GSAP transitions and precise interface movement.
+
+Do not imply that merely returning from a payment provider automatically confirms payment.
+
+## SECTION 06 — FINANCIAL VISIBILITY
+
+Headline:
+
+**Understand where the money goes.**
+
+Supporting text:
+
+Bring recorded transactions, expenses and budgets together to build a clearer picture of business finances.
+
+Show:
+- Searchable transaction ledger.
+- Incoming and outgoing activity.
+- Expense categories.
+- Monthly category budgets.
+- Budget utilisation.
+- Transaction history.
+
+Use a horizontal interactive composition or horizontally pinned scroll section on desktop.
+
+Each capability should enter the viewport with a controlled animation.
+
+Create a refined data visualisation using SVG or CSS, not a generic chart library.
+
+Use black line graphs, subtle grey reference lines and no coloured gradients.
+
+Financial figures should use tabular numerals.
+
+## SECTION 07 — CASH-FLOW INTELLIGENCE
+
+This section deserves a distinctive visual treatment.
+
+Headline:
+
+**Look beyond today's balance.**
+
+Description:
+
+Understand your recorded financial position alongside detected recurring outflows and upcoming financial scenarios.
+
+Demonstrate:
+- Current recorded balance.
+- Seven-day forecast.
+- Thirty-day forecast.
+- Baseline scenario.
+- Conservative scenario.
+- Recurring outflows.
+
+Create an animated monochrome financial graph.
+
+As the user scrolls, progressively reveal:
+- The starting recorded balance.
+- The forecast curve.
+- Recurring outflow markers.
+- Scenario comparisons.
+
+Use subtle line drawing and progressively revealed data points.
+
+Clearly distinguish recorded financial information from forecast estimates.
+
+Do not treat outstanding invoices as guaranteed future cash.
+
+## SECTION 08 — SENTINEL
+
+Give Sentinel its own distinctive product moment.
+
+Use a darker background transition or a near-black section.
+
+Headline:
+
+**The charges that quietly add up.**
+
+Supporting text:
+
+Sentinel looks for recurring charges in your transaction history, helping surface repeating costs, price changes and overlapping vendors.
+
+Create a sophisticated animated visualisation:
+- Multiple transaction observations appear.
+- Matching observations connect.
+- A recurring pattern is highlighted.
+- A price change appears.
+- An overlap between vendors becomes visible.
+
+Show a realistic Sentinel-style review interface using actual product design patterns.
+
+The visual message should be about finding patterns and providing evidence, not pretending to autonomously cancel subscriptions.
+
+Add a small explanatory note:
+
+Sentinel identifies recurring patterns from recorded transaction evidence. Subscription usage telemetry is not connected.
+
+## SECTION 09 — FINANCE COPILOT
+
+Create a premium AI product showcase.
+
+Headline:
+
+**Ask better questions of your finances.**
+
+Description:
+
+Explore your financial information through an assistant that grounds its answers in recorded data and supporting evidence.
+
+Create a visually engaging Copilot conversation.
+
+Possible demonstration question:
+
+"How much are my recurring expenses over the next 30 days?"
+
+Show:
+- A question entering the interface.
+- A carefully animated response.
+- Supporting calculation or evidence references.
+- A corresponding financial figure.
+
+Use a realistic conversation layout inspired by the actual Copilot screen.
+
+Make the interface elegant and believable.
+
+Highlight that financial figures and evidence are calculated deterministically before optional AI phrasing.
+
+Important: Copilot is an explanatory assistant, not an autonomous financial operator. It cannot move money, send invoices or modify records.
+
+## SECTION 10 — HOW MERGIN WORKS
+
+Headline:
+
+**Clarity, built into the workflow.**
+
+Create three large numbered steps:
+
+01 — Bring things together.
+
+Manage your invoices, transactions, expenses and financial activity in one workspace.
+
+02 — Understand what is happening.
+
+Explore financial summaries, spending patterns, budgets and cash-flow scenarios.
+
+03 — Make informed decisions.
+
+Review recurring charges, inspect supporting evidence and ask the Finance Copilot questions about your numbers.
+
+Use a connected vertical timeline or elegant horizontal progression.
+
+Animate the connecting line as the section enters the viewport.
+
+Avoid generic stock photography.
+
+## SECTION 11 — THE MERGIN APPROACH
+
+Headline:
+
+**Financial intelligence should be transparent.**
+
+Build a strong, minimal editorial section around four principles.
+
+**Evidence over assumptions**
+
+Financial information should be grounded in recorded activity and verifiable evidence.
+
+**Clarity over complexity**
+
+Show the important information without unnecessary interface noise.
+
+**Useful intelligence, not automation theatre**
+
+Surface meaningful patterns and context without claiming capabilities the software does not have.
+
+**Control stays with you**
+
+Keep financial decisions and record-changing actions under the user's control.
+
+Use typography and precise linework rather than icons and coloured illustrations.
+
+## SECTION 12 — WAITLIST CONVERSION
+
+This is the main conversion section.
+
+Create a full-width, dark, immersive section with a subtle architectural M background motif.
+
+Headline:
+
+**A clearer way to run your finances is coming.**
+
+Supporting text:
+
+Be among the first to experience Mergin. Join the early-access list and stay informed as we get ready to launch.
+
+Waitlist form:
+
+- Name (optional).
+- Email address (required).
+- Business name (optional).
+
+Primary button:
+
+**Get early access →**
+
+Below the form:
+
+No noise. Just meaningful updates about Mergin.
+
+Use carefully designed input fields with neutral borders, dark surfaces and refined focus transitions.
+
+Include validation, loading, error and successful-submission states.
+
+On success, display a custom confirmation animation and:
+
+**You're on the list.**
+
+Thanks for your interest in Mergin. We'll be in touch.
+
+Do not show fabricated waitlist numbers or artificial scarcity.
+
+## SECTION 13 — FAQ
+
+Create a minimal interactive accordion.
+
+Questions:
+
+1. What is Mergin?
+2. Who is Mergin designed for?
+3. What financial capabilities does Mergin provide?
+4. How does PayPal reconciliation work?
+5. What does Sentinel actually detect?
+6. How does the Finance Copilot work?
+7. When will early access become available?
+
+Answers must accurately reflect the README and current product implementation.
+
+Mention provider configuration requirements where relevant.
+
+Do not invent a launch date.
+
+## SECTION 14 — FOOTER
+
+Create a spacious, minimal footer.
+
+Left:
+- Mergin logo.
+- Finance, without the noise.
+
+Right:
+- Product
+- GitHub
+- Join the waitlist
+- Privacy
+- Terms
+
+Use actual valid links when available. Do not invent legal pages or external social accounts.
+
+Add a restrained copyright line.
+
+---
+
+# 5. MOTION AND INTERACTION ENGINE
+
+Motion quality is a major requirement.
+
+Use:
+
+- Lenis for smooth scrolling.
+- GSAP for animation timelines.
+- GSAP ScrollTrigger for scroll-based animation.
+- GSAP SplitText where available for word/line reveals.
+- SVG for animated financial visualisations.
+- CSS transforms for lightweight parallax and hover effects.
+
+Install the current `lenis` package, not the deprecated `@studio-freight/lenis` package.
+
+## Lenis + GSAP integration
+
+Use one coordinated animation loop.
+
+Recommended implementation:
+
+- Initialise Lenis with `autoRaf: false`.
+- Connect Lenis scroll events to `ScrollTrigger.update`.
+- Drive `lenis.raf(time * 1000)` through the GSAP ticker.
+- Disable GSAP lag smoothing as recommended for this integration.
+- Properly remove listeners, ticker callbacks and destroy Lenis during cleanup.
+
+Avoid running multiple competing animation loops.
+
+## GSAP animation requirements
+
+Implement the following:
+
+**Text effects**
+- SplitText masked line reveals.
+- Word-by-word headline entrances.
+- Subtle character reveals for selected small labels.
+- Scroll-triggered section headings.
+- Paragraph opacity and vertical reveals.
+
+**Scroll effects**
+- Scroll-triggered SVG path drawing.
+- Pinned product showcase.
+- Horizontal scrolling feature storytelling on desktop.
+- Controlled parallax on large architectural elements.
+- Progressive chart and data-point animation.
+- Scroll-linked image masking and cropping.
+
+**Micro-interactions**
+- Magnetic CTA hover on desktop.
+- Subtle button arrow movement.
+- Navigation underline transitions.
+- Smooth accordion expansion.
+- Interactive product preview tabs.
+- Refined input focus transitions.
+- Cursor interactions on selected graphical elements.
+
+**Transitions**
+- Dark-to-light section transitions.
+- Staggered element entrances.
+- Subtle background transformations.
+- Consistent motion timing across the website.
+
+Animations should communicate hierarchy and make product functionality easier to understand.
+
+Avoid animating everything simultaneously.
+
+## Motion performance
+
+- Prefer transforms and opacity.
+- Avoid continuous expensive filter effects.
+- Avoid excessive backdrop blur.
+- Do not create a massive WebGL or particle system just for decoration.
+- Clean up GSAP timelines and ScrollTriggers on component unmount.
+- Use responsive animation configurations.
+- Support `prefers-reduced-motion`.
+- Preserve native scrolling and keyboard-accessible navigation.
+- Use native touch scrolling on mobile rather than forcing desktop-style smooth-scroll behaviour.
+- Ensure pinned animations never trap visitors or make content inaccessible.
+
+The page must remain fast and smooth on ordinary laptops and mobile devices.
+
+---
+
+# 6. FUNCTIONAL REQUIREMENTS
+
+This must be a functioning prototype, not just a beautiful static mockup.
+
+### Waitlist
+
+If building inside the existing Mergin repository:
+
+- Create a dedicated waitlist API endpoint, such as `POST /api/waitlist`.
+- Validate submitted values using Zod.
+- Persist signups using the existing SQLite architecture.
+- Handle duplicate email addresses gracefully.
+- Add basic abuse protection and rate limiting.
+- Never expose server-side credentials.
+- Only display successful confirmation after the signup has actually been stored.
+
+If the environment cannot support a backend, clearly separate demo-mode behaviour from real signup persistence. Do not pretend that information has been collected.
+
+### Navigation
+
+- Functional anchor navigation.
+- Active navigation state where appropriate.
+- Proper mobile menu.
+- Smooth section transitions.
+- No broken links.
+
+### Interactive elements
+
+- FAQ accordion works.
+- Product tabs work.
+- Buttons have functional actions.
+- Waitlist form has validation and feedback.
+- Scroll-triggered sections work after resize.
+- All interactions work on touchscreens and keyboard navigation.
+
+### Existing application
+
+Do not replace or disrupt the existing Mergin software.
+
+Preserve:
+- Existing `/login` functionality.
+- Existing `/app` routes.
+- Authentication.
+- API endpoints.
+- Server-side reconciliation.
+- Existing product components and shared architecture.
+
+Build the marketing experience as a separate, clearly structured route or entry surface, depending on the existing routing configuration.
+
+Do not rewrite the existing application simply to accommodate the landing page.
+
+---
+
+# 7. TECHNICAL STACK
+
+Prioritise compatibility with the existing repository.
+
+Existing architecture:
+- React 19.
+- TypeScript.
+- React Router 7.
+- Vite 7.
+- Tailwind CSS.
+- Express 5.
+- Zod.
+- SQLite.
+
+Additional packages:
+- `lenis`
+- `gsap`
+- GSAP ScrollTrigger.
+- GSAP SplitText where available.
+
+Use modular, reusable React components.
+
+Suggested structure:
+
+src/
+  components/
+    navigation/
+    hero/
+    sections/
+    product-showcase/
+    motion/
+    waitlist/
+    footer/
+  hooks/
+  animations/
+  styles/
+  pages/
+
+Organise GSAP logic into reusable utilities or hooks rather than scattering animation code across components.
+
+Maintain proper TypeScript types.
+
+Avoid unnecessary dependencies.
+
+---
+
+# 8. RESPONSIVE DESIGN
+
+Desktop:
+- Full cinematic hero.
+- Large editorial typography.
+- Rich scroll interactions.
+- Pinned horizontal product storytelling where appropriate.
+- Large interface compositions.
+
+Tablet:
+- Reflow layouts.
+- Reduce parallax intensity.
+- Preserve visual hierarchy.
+- Avoid clipped sections.
+
+Mobile:
+- Excellent typography and spacing.
+- Single-column layouts.
+- Native vertical scrolling.
+- No forced horizontal scroll experiences.
+- Accessible touch targets.
+- Simplified but still beautiful animations.
+- Responsive navigation and waitlist form.
+
+Test at 1440px, 1280px, 1024px, 768px, 390px and 320px widths.
+
+---
+
+# 9. QUALITY BAR
+
+The result must have the following qualities:
+
+- Instantly recognisable Mergin branding.
+- Excellent first impression.
+- Distinctive and intentional visual storytelling.
+- Beautiful transitions between sections.
+- Actual product-interface demonstrations.
+- Sophisticated typography.
+- Consistent monochromatic visual identity.
+- High-quality GSAP animations.
+- Smooth Lenis integration.
+- Clear product explanations.
+- Conversion-focused waitlist experience.
+- Excellent mobile responsiveness.
+- Accessibility and performance.
+
+Avoid:
+- Generic gradient-heavy SaaS templates.
+- Random floating glass cards.
+- Excessive rounded pills.
+- Unnecessary stock imagery.
+- Emoji-based feature illustrations.
+- Artificial statistics.
+- Fake testimonials.
+- Invented integrations.
+- Excessive animation that interferes with reading.
+- Repetitive feature cards that look like a template.
+
+---
+
+# 10. FINAL EXECUTION INSTRUCTIONS
+
+Work in this order:
+
+1. Inspect and understand the repository and product.
+2. Inspect the actual brand assets and existing product screenshots.
+3. Establish the landing-page design system.
+4. Build the complete page structure.
+5. Implement the navigation and waitlist interaction.
+6. Implement Lenis and GSAP integration.
+7. Add the product showcase and scroll storytelling.
+8. Implement responsive behaviour.
+9. Verify accessibility, reduced-motion support and performance.
+10. Run the build, lint and existing tests.
+
+Do not stop after generating a hero section or a collection of static screenshots.
+
+Build the complete, connected website.
+
+After implementation, provide a summary of the completed sections, new dependencies, waitlist persistence mechanism, and any features requiring further configuration.
+
+## FINAL CREATIVE DIRECTION
+
+Make Mergin feel like a company that takes financial software seriously.
+
+The design should be visually ambitious but intellectually restrained.
+
+It should be memorable without being loud, animated without being distracting, and premium without being pretentious.
+
+When a visitor leaves the website, they should understand three things:
+
+1. Mergin brings the important parts of small-business finances together.
+2. Its intelligence is built around financial evidence and clarity.
+3. They want to be among the first people to use it.
+
+**MERGIN. Finance, without the noise.**

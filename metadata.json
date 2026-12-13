@@ -1,0 +1,6 @@
+{
+  "name": "MERGIN — Finance, without the noise.",
+  "description": "MERGIN is a unified financial workspace for small businesses — combining invoicing, server-side PayPal reconciliation, transaction ledgers, budgets, cash-flow forecasting, Sentinel recurring intelligence, and a grounded Finance Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

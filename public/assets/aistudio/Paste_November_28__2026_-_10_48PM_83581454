@@ -1,0 +1,1249 @@
+# MERGIN — PREMIUM INTERACTIVE EXPERIENCE UPGRADE
+## Advanced React Components · GSAP · React Bits · Liquid Glass · Scroll Storytelling · Performance Engineering
+
+You are an award-winning creative frontend engineer, senior React developer, motion graphics designer, interaction designer and digital art director.
+
+Your task is to take the EXISTING MERGIN WAITLIST WEBSITE and significantly elevate its visual design, interaction quality, motion system, scroll storytelling and overall user experience.
+
+This is an enhancement of an already developed and functioning MVP.
+
+**DO NOT rebuild the website from scratch. DO NOT replace the existing design with a template. DO NOT remove or break existing functionality.**
+
+The objective is to transform the existing Mergin website into a highly polished, premium, interactive SaaS experience comparable to the best Awwwards-quality software websites.
+
+The website should feel like a combination of:
+
+- Apple's cinematic product presentation.
+- Linear's minimal and precise interface design.
+- Stripe's product storytelling.
+- Premium Framer interactive websites.
+- High-end motion design created with After Effects.
+- Carefully art-directed interactive React experiences.
+
+The final experience must be beautiful, smooth, responsive, accessible and fast on desktop, laptop, tablet and mobile.
+
+---
+
+# 1. FIRST: AUDIT THE EXISTING MVP
+
+Before touching any code, thoroughly inspect the existing project.
+
+Understand the current implementation, including:
+
+- Application framework and version.
+- Existing React component hierarchy.
+- Existing homepage layout and section structure.
+- Current navigation and routing.
+- Existing Mergin logo and brand assets.
+- Existing hero background monogram.
+- Existing intro/loading animation, if implemented.
+- Existing typography and design tokens.
+- Current Tailwind and CSS configuration.
+- Existing GSAP timelines and ScrollTriggers.
+- Existing Lenis smooth-scroll implementation.
+- Current responsive breakpoints.
+- Existing waitlist form and validation.
+- Existing backend/API integration.
+- Existing feature components and product screenshots.
+
+Use the existing MVP as the primary reference.
+
+Determine which components should be enhanced and which can remain unchanged.
+
+Do not duplicate existing components.
+
+Do not unnecessarily restructure the application.
+
+Do not migrate frameworks.
+
+Do not remove existing packages unless there is a genuine technical reason.
+
+## Important preservation requirements
+
+Preserve:
+- Existing homepage content.
+- Existing logo and original Mergin brand assets.
+- Existing hero layout.
+- Existing hero headline and supporting text.
+- Existing oversized architectural M background.
+- Existing navigation links.
+- Existing section structure.
+- Existing waitlist form.
+- Existing API and backend integration.
+- Existing form validation and success states.
+- Existing footer and functional links.
+- Existing routes and page behaviour.
+- Existing responsive layouts.
+- Existing cinematic monogram introduction.
+
+The result must remain recognisably the same Mergin website, only substantially more sophisticated.
+
+Before making changes, inspect the current Git state if available. Never discard uncommitted user changes or overwrite existing work.
+
+---
+
+# 2. DESIGN DIRECTION — ARCHITECTURAL MINIMALISM × FLUID INTERACTION
+
+Mergin's design identity must remain monochromatic.
+
+Brand:
+
+MERGIN
+
+Brand line:
+
+Finance, without the noise.
+
+Design philosophy:
+
+Architectural Minimalism × Swiss Precision × Modern Fintech.
+
+The site should feel:
+- Confident.
+- Premium.
+- Minimal.
+- Technical.
+- Fluid.
+- Sophisticated.
+- Interactive.
+- Precise.
+
+## Colour system
+
+Follow the existing Mergin design tokens.
+
+Primary black: #0A0A0A
+
+Graphite: #333333
+
+Slate: #686868
+
+Muted grey: #929292
+
+Structural border: #E6E6E6
+
+Light canvas: #F6F6F6
+
+Raised surface: #FFFFFF
+
+Dark surface: #171717
+
+Do not introduce purple or blue AI gradients, neon colours, bright fintech green or colourful generic SaaS styling.
+
+Use monochromatic surface variations, subtle grayscale gradients, silver highlights and restrained lighting.
+
+## Typography
+
+Use the existing Inter typography system.
+
+Focus on:
+- Large editorial headlines.
+- Carefully controlled line breaks.
+- Responsive font sizing.
+- Tight but readable tracking.
+- Strong typographic hierarchy.
+- Large negative spaces.
+- Precise alignment.
+- Consistent line heights.
+
+Motion should improve the reading experience instead of making text difficult to follow.
+
+---
+
+# 3. COMPONENT LIBRARIES — INVESTIGATE AND INTEGRATE
+
+Use the following component ecosystems.
+
+However, do not indiscriminately install everything.
+
+Inspect the actual component documentation, source, dependencies, installation instructions, licensing and current compatibility before integration.
+
+Use components as reusable source code inside the existing React application.
+
+## A. REACT BITS — PRIMARY ANIMATION COMPONENT LIBRARY
+
+Website:
+https://reactbits.dev/
+
+Prioritise these components:
+
+### 1. Scroll Expand
+
+https://reactbits.dev/animations/scroll-expand
+
+Priority: VERY HIGH.
+
+Use for the main product showcase.
+
+Create an immersive scroll-driven transition in which a contained application preview expands into a larger full-screen product demonstration.
+
+The image should:
+- Start as a beautifully framed dashboard preview.
+- Scale progressively as the user scrolls.
+- Expand into a large, immersive composition.
+- Reveal supporting product information.
+- Transition naturally into the next section.
+
+Use actual Mergin screenshots.
+
+Do not invent application screens.
+
+### 2. Blur Text
+
+https://reactbits.dev/text-animations/blur-text
+
+Priority: VERY HIGH.
+
+Apply to:
+- Selected hero headlines.
+- Major section headings.
+- Product statements.
+- The final waitlist headline.
+
+Text should transition from a slightly blurred state into sharp focus with controlled vertical movement and stagger.
+
+Keep the effect elegant, not excessively dramatic.
+
+### 3. Animated Content
+
+https://reactbits.dev/animations/animated-content
+
+Priority: VERY HIGH.
+
+Use for:
+- Feature section entrances.
+- Product screenshots.
+- Feature descriptions.
+- Supporting content.
+- Selected interface panels.
+
+Implement responsive staggered entrances, restrained movement and subtle opacity transitions.
+
+Do not animate every paragraph identically.
+
+### 4. Cursor Grid
+
+https://reactbits.dev/
+
+Priority: HIGH.
+
+Use the appropriate Cursor Grid implementation if present in the current registry.
+
+Apply it to the existing dark hero background.
+
+The existing dotted grid should subtly respond to mouse movement.
+
+Requirements:
+- Monochrome dots.
+- Restrained interaction radius.
+- Low visual intensity.
+- No bright colours.
+- No constant distracting movement.
+- Disable unnecessary pointer calculations on touch devices.
+
+Preserve the existing background aesthetic.
+
+### 5. Magnet
+
+https://reactbits.dev/
+
+Use for a subtle magnetic interaction on desktop CTA buttons.
+
+The buttons should move slightly towards the pointer and settle naturally.
+
+Do not make the CTA move excessively.
+
+Disable this on touch devices.
+
+### 6. Glare Hover
+
+Use for selected premium feature cards and interactive screenshot panels.
+
+A subtle directional silver reflection should travel across the element when hovered.
+
+No bright rainbow reflections.
+
+### 7. ScrollStack / ScrollFloat
+
+Use only where they meaningfully improve the existing storytelling.
+
+Avoid using these alongside several competing pinned-card systems.
+
+Each section should have a clear visual purpose.
+
+### 8. GlassSurface / FluidGlass
+
+Explore the current React Bits implementations.
+
+Use selected liquid-glass treatments for navigation, buttons and small floating information elements.
+
+Avoid expensive full-page glass effects.
+
+All components must be adapted to Mergin's grayscale design system.
+
+---
+
+## B. 21ST.DEV — LIQUID GLASS AND PREMIUM UI
+
+Website:
+
+https://21st.dev/community/components
+
+Liquid Glass collection:
+
+https://21st.dev/community/components/explore/liquid-glass-components
+
+Use these selectively.
+
+### Liquid Glass Button
+
+Reference:
+
+https://21st.dev/@designali-in/components/liquid-glass-button
+
+Use for:
+- Secondary hero CTA.
+- Selected interactive feature actions.
+- Optional floating action buttons.
+
+Implement:
+- Translucent surface.
+- Controlled blur.
+- Thin white border.
+- Subtle light reflection.
+- Refined hover movement.
+- Smooth focus states.
+
+Keep the main waitlist CTA strongly visible and readable.
+
+### Liquid Glass Card
+
+Reference:
+
+https://21st.dev/@designali-in/components/liquid-glass-card
+
+Use for selected floating feature details and product metadata.
+
+### Navigation components
+
+Explore premium floating navigation and glass navigation components from the current 21st.dev catalogue.
+
+Use their implementation only if compatible with the existing navbar.
+
+Do not replace working navigation with a visually attractive but dysfunctional component.
+
+### Component integration requirements
+
+Inspect all dependencies before copying source.
+
+Make components compatible with the existing React version and Tailwind configuration.
+
+Do not create duplicate UI primitives.
+
+Keep actual navigation, forms and buttons accessible.
+
+---
+
+## C. COMPONENTRY — ADVANCED PRODUCT STORYTELLING
+
+Website:
+
+https://componentry.dev/
+
+### 1. Scroll Tilted Grid
+
+Reference:
+
+https://componentry.dev/docs/components/scroll-tilted-grid
+
+Priority: VERY HIGH.
+
+Use for the product screenshot gallery.
+
+Show:
+- Dashboard.
+- Invoices.
+- Transactions.
+- Cash Flow.
+- Sentinel.
+- Copilot.
+
+The gallery should respond to scrolling with subtle perspective, staggered entrances, tilt and blur-to-focus transitions.
+
+Use authentic Mergin screenshots.
+
+Do not make the screenshots excessively tilted or unreadable.
+
+This is one of the main interactive highlights of the website.
+
+Important:
+Disable the component's built-in smooth-scroll controller if required. Reuse the existing application Lenis instance.
+
+### 2. Sticky Scroll Cards
+
+Reference:
+
+https://componentry.dev/docs/components/sticky-scroll-cards
+
+Use for selected feature storytelling if it provides a better result than a simple layout.
+
+Create a visually connected sequence of product features with carefully controlled sticky positioning, scaling and card transitions.
+
+Do not combine multiple unnecessary pinned-card implementations.
+
+### 3. Kinetic Text Reveal
+
+Reference:
+
+https://componentry.dev/docs/components/kinetic-text-reveal
+
+Use on selected editorial headings.
+
+Create word-based and line-based reveals with precise timing.
+
+Maintain clear readability.
+
+---
+
+## D. ORIGINKIT — ADVANCED VISUAL EFFECTS
+
+Website:
+
+https://www.originkit.dev/
+
+### 1. Fluid Image Reveal
+
+Reference:
+
+https://www.originkit.dev/components/fluid-image-reveal
+
+Priority: HIGH.
+
+Use to reveal actual dashboard or product screenshots through controlled organic masks.
+
+Use:
+- Grayscale displacement.
+- Subtle fluid mask movement.
+- Smooth reveal.
+- Carefully tuned animation speed.
+
+Keep the final screenshot perfectly clear.
+
+Use only on one or two major product visuals.
+
+If its WebGL implementation causes performance issues, replace it with a lightweight CSS mask transition.
+
+### 2. Liquid Glass Carousel
+
+Reference:
+
+https://www.originkit.dev/components/liquid-glass-carousel
+
+Optional.
+
+Consider for a dedicated interactive product gallery only if it adds meaningful value.
+
+Do not use it as a requirement.
+
+Avoid expensive repeated WebGL rendering across the page.
+
+### 3. Scroll Wave Field
+
+Reference:
+
+https://www.originkit.dev/components/scroll-wave-field
+
+Optional experimental effect.
+
+Only use a reduced-density monochromatic version if it improves the existing hero or a specific transition.
+
+Do not implement a heavy 10,000-point background simulation throughout the site.
+
+Keep the existing dotted Mergin background as the dominant visual language.
+
+### 4. Dither Reveal
+
+Reference:
+
+https://www.originkit.dev/components/dither-reveal
+
+Optional.
+
+Could be used for one selected screenshot transition.
+
+Avoid using the effect over financial text or dense interfaces.
+
+---
+
+## E. ACETERNITY UI — SCROLL STORYTELLING
+
+Website:
+
+https://ui.aceternity.com/
+
+### 1. Sticky Scroll Reveal
+
+https://ui.aceternity.com/components/sticky-scroll-reveal
+
+Priority: HIGH.
+
+Use as an alternative to other sticky-card systems for the feature introduction.
+
+As visitors scroll:
+- A product visual remains in focus.
+- Text descriptions progress.
+- The accompanying visual changes.
+- Previous information transitions smoothly.
+- The following feature enters naturally.
+
+Use the actual Mergin screenshots.
+
+### 2. Floating Navbar
+
+https://ui.aceternity.com/components/floating-navbar
+
+Use as a reference for improving the existing navigation if necessary.
+
+### 3. 3D Card Effect
+
+https://ui.aceternity.com/components/3d-card-effect
+
+Use very subtle perspective on selected interactive product cards.
+
+Do not introduce aggressive tilt.
+
+### 4. Tracing Beam
+
+https://ui.aceternity.com/components/tracing-beam
+
+Use as an optional visual element in the "How Mergin Works" or product workflow section.
+
+The beam should be a thin graphite/white line, not a colourful glow.
+
+---
+
+## F. MAGIC UI AND MOTION PRIMITIVES
+
+Explore:
+
+https://magicui.design/
+
+https://motion-primitives.com/
+
+Use selected text reveal and animated grouping components where they offer a simpler implementation.
+
+Priority:
+- Text Reveal.
+- Text Animate.
+- Animated Group.
+- Text Effect.
+- Text Loop.
+
+Avoid adding a second large animation system just to achieve effects that GSAP already handles well.
+
+---
+
+## G. RIPPLIX — INTERACTION REFERENCE
+
+Website:
+
+https://www.ripplix.com/
+
+Use this resource to inspect real-world interaction patterns.
+
+Take visual and timing inspiration from:
+- Hero intro reveals.
+- Staggered headline entrances.
+- Scroll-scrub storytelling.
+- Navbar hover expansion.
+- Magnetic button interactions.
+- Stacked card transitions.
+- Scroll-linked section transitions.
+
+Ripplix is primarily a source of interaction references, not a required package dependency.
+
+Reproduce suitable interactions using the project's existing React, GSAP and CSS architecture.
+
+---
+
+# 4. IMPLEMENT THE FOLLOWING WEBSITE UPGRADES
+
+Preserve the existing page structure and enhance each section.
+
+## SECTION 01 — EXISTING CINEMATIC INTRO
+
+Keep the existing Mergin monogram intro if it has been implemented.
+
+Do not recreate or replace it.
+
+Maintain the existing central 3D rotation and seamless transformation into the large architectural background monogram.
+
+Improve only if there are genuine issues with timing, quality, responsiveness or performance.
+
+Ensure that the intro:
+- Runs once per fresh page load.
+- Does not replay on anchor navigation.
+- Works on desktop and mobile.
+- Supports reduced motion.
+- Never leaves the screen stuck behind a black overlay.
+
+## SECTION 02 — HERO
+
+Keep the existing hero composition.
+
+Improve its movement:
+
+- Use BlurText or GSAP masked line reveals on the main headline.
+- Use a subtle text stagger.
+- Animate the supporting paragraph.
+- Introduce a gentle magnetic interaction on CTA buttons.
+- Add a restrained cursor-responsive dotted grid.
+- Introduce a subtle spotlight effect in selected areas.
+- Add a small parallax movement to the existing architectural M.
+
+Add no unnecessary background elements.
+
+The hero should remain recognisably the current Mergin hero.
+
+## SECTION 03 — NAVIGATION
+
+Upgrade the existing navigation to a premium floating navigation system.
+
+Initial state:
+- Transparent.
+- Minimal.
+- Original Mergin logo.
+- Existing navigation items.
+- Existing waitlist CTA.
+
+Scrolled state:
+- Smooth translucent background.
+- Controlled backdrop blur.
+- Fine border.
+- Subtle shadow.
+- A slightly more compact appearance.
+
+Use a carefully tuned liquid glass effect.
+
+Add:
+- Animated active-section indicator.
+- Refined link hover transitions.
+- CTA magnet effect on desktop.
+- Smooth mobile menu transitions.
+
+Do not change link destinations or break anchor navigation.
+
+## SECTION 04 — PRODUCT SHOWCASE
+
+Make this the most sophisticated section of the website.
+
+Use actual Mergin dashboard screenshots.
+
+Create a scroll-driven product showcase.
+
+Use Scroll Expand and Scroll Tilted Grid where appropriate.
+
+Composition:
+
+A dashboard preview first enters the viewport in a carefully framed container.
+
+As the visitor scrolls:
+- The dashboard enlarges.
+- Interface layers enter with staggered movement.
+- Supporting information appears.
+- The visual transitions to individual product capabilities.
+- The product showcase gradually leads into the feature sections.
+
+For large desktop screens, use controlled pinning and scroll-scrub animation.
+
+For mobile, use vertically stacked screenshots instead of demanding horizontal scrolling or excessive pinning.
+
+Use CSS image masking, SVG or the Fluid Image Reveal component to introduce selected screenshots.
+
+Screenshots must remain authentic and legible.
+
+## SECTION 05 — PRODUCT FEATURE CARDS
+
+Improve the existing features section without rewriting its underlying product information.
+
+Use:
+- Animated Content.
+- Glare Hover.
+- Subtle 3D Card Effect.
+- Scroll reveals.
+- Magnetic interactions only where appropriate.
+
+Create a coherent collection of product visual compositions.
+
+Invoicing:
+Show the genuine invoice interface and a subtle invoice-detail reveal.
+
+Expenses:
+Show the ledger and expense categories.
+
+Budgets:
+Show budget utilisation and selected transaction details.
+
+Cash Flow:
+Create a clean animated SVG visualisation.
+
+Sentinel:
+Animate recurring transaction points connecting through thin geometric lines.
+
+Copilot:
+Demonstrate an actual conversation with a genuine evidence reference.
+
+Each feature should be visually distinct but still share the same design language.
+
+## SECTION 06 — CASH-FLOW INTERACTION
+
+Upgrade the cash-flow product demonstration.
+
+Build an elegant monochrome SVG chart.
+
+Animate:
+- The starting recorded balance.
+- The line drawing.
+- Forecast markers.
+- Seven-day scenario.
+- Thirty-day scenario.
+- Baseline and conservative scenarios.
+
+Use GSAP ScrollTrigger to reveal the graph in sync with scrolling.
+
+The chart should feel sophisticated, not like a generic analytics-library component.
+
+Use tabular financial numerals.
+
+Keep recorded information and forecast scenarios clearly distinguished.
+
+Never fabricate customer financial performance.
+
+## SECTION 07 — SENTINEL INTERACTION
+
+Make the Sentinel section visually engaging.
+
+Show a pattern of transaction observations.
+
+As the user scrolls:
+- Individual dots appear.
+- Matching observations connect.
+- A recurring pattern is highlighted.
+- A price-change indicator enters.
+- Overlapping vendors are revealed.
+
+Create a transition into the genuine Sentinel interface.
+
+Use the existing design language.
+
+Avoid science-fiction radar animations.
+
+The visual must communicate recurring-charge detection from ledger evidence, not subscription usage monitoring.
+
+## SECTION 08 — FINANCE COPILOT
+
+Create a polished product demonstration.
+
+Use the actual Copilot interface.
+
+Animate a question entering:
+
+"Summarise my 30-day cash-flow outlook."
+
+Reveal:
+- The response.
+- Financial figures.
+- Supporting evidence references.
+
+Use subtle chat entrance motion and text reveals.
+
+Avoid pretending that Copilot can execute financial operations.
+
+Do not invent financial answers.
+
+## SECTION 09 — HOW MERGIN WORKS
+
+Improve the existing workflow section using Sticky Scroll Reveal or a lightweight timeline.
+
+Create a progression:
+
+01 — Bring things together.
+
+02 — Understand what is happening.
+
+03 — Make informed decisions.
+
+Use:
+- Vertical progress indicator.
+- Animated tracing line.
+- Subtle image transitions.
+- Carefully timed text reveals.
+
+Keep the information readable and accessible.
+
+## SECTION 10 — WAITLIST CONVERSION
+
+Upgrade the existing waitlist section.
+
+Maintain the actual signup implementation.
+
+Improve:
+- Input appearance.
+- Focus transitions.
+- Validation feedback.
+- CTA interactions.
+- Loading animation.
+- Success state.
+
+Use a selected liquid-glass or magnetic interaction for the CTA.
+
+The confirmation should feel premium and properly integrated into the website.
+
+Do not change the signup API or data storage unnecessarily.
+
+## SECTION 11 — FOOTER
+
+Preserve the existing footer content and links.
+
+Add a subtle entrance reveal, restrained hover interactions and a smooth transition into the final architectural background.
+
+Avoid distracting continuous animations.
+
+---
+
+# 5. THE MOTION SYSTEM
+
+Build a coherent animation system rather than adding disconnected animation effects.
+
+Use the existing GSAP installation as the primary orchestration engine.
+
+## GSAP requirements
+
+Use:
+- GSAP timelines.
+- ScrollTrigger.
+- @gsap/react where installed.
+- SplitText only where available and appropriately licensed.
+- Scroll-linked animation.
+- Responsive animation contexts.
+- SVG path drawing.
+- Masked text reveals.
+- Scrubbed image transitions.
+
+Use `useGSAP()` and component-scoped animation contexts.
+
+Every animation must clean up correctly when components unmount.
+
+Avoid duplicate ScrollTrigger instances.
+
+Use consistent easing and timing.
+
+Suggested timings:
+
+| Interaction | Duration |
+|---|---|
+| Button hover | 150–250ms |
+| Navigation transitions | 200–350ms |
+| Text reveal | 450–800ms |
+| Feature entrance | 500–800ms |
+| Product transitions | 700–1100ms |
+| Hero choreography | 900–1400ms |
+
+Do not use arbitrary durations everywhere.
+
+## Lenis requirements
+
+Use the application's existing Lenis instance.
+
+There must be ONE smooth-scroll controller.
+
+Connect it properly with GSAP ScrollTrigger.
+
+Do not let React Bits, Componentry or Aceternity initialize competing Lenis instances.
+
+For components with built-in smooth scrolling:
+- Disable their internal scroll controller if supported.
+- Reuse the existing application scrolling behaviour.
+- Ensure anchors work correctly.
+- Ensure scroll positions update correctly.
+- Avoid nested scroll containers unless necessary.
+
+Refresh ScrollTrigger calculations when the layout changes.
+
+Do not create multiple RAF loops.
+
+## Animation composition
+
+Every section should use a controlled combination of:
+
+- Opacity.
+- Translation.
+- Scale.
+- Masking.
+- Blur.
+- Perspective.
+- Small depth changes.
+- Stagger.
+- Scroll-linked animation.
+
+Do not animate all properties simultaneously.
+
+Do not use blur on large elements continuously.
+
+Prefer short, meaningful transitions.
+
+---
+
+# 6. PERFORMANCE ENGINEERING — NON-NEGOTIABLE
+
+This website must look impressive while remaining fast.
+
+Performance is part of the design requirement.
+
+Do not treat it as an optional final optimisation.
+
+## A. Rendering performance
+
+Prefer:
+- CSS transforms.
+- Opacity transitions.
+- SVG animation.
+- GPU-friendly composition.
+- Efficient event listeners.
+- Lazy-loaded image assets.
+- Proper image dimensions.
+- Reusable component instances.
+
+Avoid:
+- Large numbers of continuously animated particles.
+- Expensive real-time blur across full-screen sections.
+- Repeated WebGL contexts.
+- Multiple concurrent shader effects.
+- Heavy canvas rendering on every scroll event.
+- Unnecessary React state updates during animation.
+- Large unnecessary DOM trees.
+- Continuously running animations outside the visible viewport.
+
+## B. WebGL and shader effects
+
+Use Fluid Image Reveal or other shader-based effects only where they contribute significant visual value.
+
+Never run multiple expensive shader components simultaneously without measuring the performance impact.
+
+For the Scroll Wave Field:
+- Reduce point density.
+- Limit the effect to one section.
+- Stop or simplify it outside the viewport.
+- Provide a static background fallback.
+- Disable it on low-powered devices when necessary.
+
+For Liquid Glass:
+- Keep blur surfaces small.
+- Use restrained opacity.
+- Avoid full-screen backdrop-filter layers.
+- Simplify the effect on mobile.
+
+## C. Lazy loading
+
+Load expensive visual assets only when necessary.
+
+Prioritise loading:
+- Logo.
+- Hero background.
+- Initial hero fonts.
+- Above-the-fold critical elements.
+
+Lazy-load:
+- Product screenshots below the fold.
+- Large galleries.
+- Optional 3D components.
+- Expensive shader modules.
+- Nonessential visual assets.
+
+Reserve image dimensions to avoid layout shifts.
+
+## D. Responsive performance
+
+Desktop:
+- Full visual effects.
+- Carefully controlled perspective.
+- Pointer interactions.
+- Smooth scroll storytelling.
+- Selected WebGL effects.
+
+Tablet:
+- Reduce perspective.
+- Simplify pinned sections.
+- Reduce visual density.
+
+Mobile:
+- Disable cursor-follow effects.
+- Use native scrolling.
+- Reduce shader density or disable expensive effects.
+- Avoid oversized blurred elements.
+- Avoid long pinned sections.
+- Reduce motion complexity.
+- Maintain touch-friendly interactions.
+
+## E. Accessibility
+
+Respect:
+
+`prefers-reduced-motion: reduce`
+
+When enabled:
+- Replace animated text reveals with simple transitions.
+- Remove parallax.
+- Remove unnecessary pinned scenes.
+- Disable cursor effects.
+- Simplify 3D animations.
+- Preserve all content and interactions.
+
+Ensure:
+- Keyboard navigation.
+- Proper focus states.
+- Readable contrast.
+- Accessible buttons.
+- Semantic HTML.
+- No content hidden behind failed animations.
+
+The website must remain usable without JavaScript animation effects.
+
+---
+
+# 7. UI/UX IMPROVEMENTS
+
+Beyond animation, improve the website's overall usability and finish.
+
+Do not assume that a more animated page is automatically a better page.
+
+Review each existing section and improve:
+
+### Visual hierarchy
+- More intentional spacing.
+- Better alignment.
+- Consistent section rhythm.
+- Responsive typography.
+- Clear CTA placement.
+- Improved text readability.
+
+### Interaction feedback
+- Button hover and active states.
+- Focus indicators.
+- Selected navigation states.
+- Input feedback.
+- Interactive tabs.
+- Clear scroll indicators.
+
+### Product comprehension
+- Make the actual Mergin application easier to understand.
+- Connect feature descriptions to their corresponding product screens.
+- Use genuine interface details.
+- Make each feature visually distinct.
+- Avoid repetitive feature cards.
+
+### Conversion
+- Keep the waitlist CTA prominent.
+- Provide a clear path to signup.
+- Avoid unnecessary navigation friction.
+- Preserve the existing waitlist form functionality.
+
+---
+
+# 8. RESPONSIVE ACCEPTANCE REQUIREMENTS
+
+Test at:
+
+- 320px.
+- 360px.
+- 390px.
+- 430px.
+- 768px.
+- 1024px.
+- 1280px.
+- 1440px.
+- 1920px.
+
+At every breakpoint, verify:
+
+- No horizontal page overflow.
+- No overlapping navigation.
+- No clipped headlines.
+- No distorted product screenshots.
+- No broken pinned sections.
+- No inaccessible CTA.
+- No broken waitlist inputs.
+- No animations that hide important information.
+- No unintended blank space.
+- No layout shifts during loading.
+
+The mobile site must be designed specifically for touch, not merely compressed desktop CSS.
+
+---
+
+# 9. IMPLEMENTATION STRATEGY
+
+Implement the enhancement in stages.
+
+Do not change everything simultaneously.
+
+### STAGE 01 — Audit and preservation
+
+Inspect the current project, dependencies, Git state, components and animations.
+
+Identify which features are already present.
+
+Create a safe change plan.
+
+### STAGE 02 — Core motion integration
+
+Verify the existing Lenis and GSAP integration.
+
+Correct lifecycle and cleanup issues only when necessary.
+
+Establish one coordinated animation system.
+
+### STAGE 03 — Typography and hero
+
+Integrate:
+- React Bits Blur Text.
+- Selected kinetic text effects.
+- Cursor Grid if compatible.
+- Subtle CTA Magnet.
+
+Preserve the monogram and existing hero.
+
+### STAGE 04 — Navigation and liquid glass
+
+Integrate a selected Liquid Glass component from 21st.dev.
+
+Ensure that navigation links and mobile behaviour remain functional.
+
+### STAGE 05 — Product storytelling
+
+Implement:
+- React Bits Scroll Expand.
+- Componentry Scroll Tilted Grid.
+- Selected Sticky Scroll Reveal treatment.
+
+Use actual product screenshots.
+
+### STAGE 06 — Feature motion
+
+Implement:
+- Animated Content.
+- Controlled SVG charts.
+- Sentinel pattern animation.
+- Copilot conversation reveal.
+- Selected Glare Hover effects.
+
+### STAGE 07 — Visual refinements
+
+Integrate Fluid Image Reveal only if performance permits.
+
+Polish spacing, alignment, transitions, hover and CTA states.
+
+### STAGE 08 — Performance and QA
+
+Test desktop, tablet, mobile and reduced-motion behaviour.
+
+Run the existing development server and inspect the real rendered experience.
+
+---
+
+# 10. STRICT RULES TO AVOID BREAKING THE EXISTING APPLICATION
+
+These rules override any component library's default implementation.
+
+1. Do not replace the existing homepage.
+2. Do not rewrite the app routing.
+3. Do not replace existing page sections.
+4. Do not change the waitlist backend.
+5. Do not break the current form submission.
+6. Do not remove existing navigation.
+7. Do not replace the Mergin logo.
+8. Do not remove the cinematic intro.
+9. Do not alter existing product claims.
+10. Do not invent product screenshots or financial figures.
+11. Do not duplicate Lenis.
+12. Do not register ScrollTrigger repeatedly.
+13. Do not install unnecessary competing animation libraries.
+14. Do not blindly copy default purple, blue or neon component styling.
+15. Do not add large WebGL effects without testing.
+16. Do not use multiple competing sticky scroll systems in one viewport.
+17. Do not create horizontal overflow on mobile.
+18. Do not leave elements permanently hidden if an animation fails.
+19. Do not make changes to unrelated components.
+20. Do not claim completion without testing the functioning website.
+
+If a component conflicts with the current architecture, adapt the component or create a lightweight equivalent using the existing stack.
+
+A component is optional if it harms responsiveness, performance or accessibility.
+
+---
+
+# 11. FINAL TESTING AND DELIVERABLES
+
+After completing the work:
+
+1. Run the application.
+2. Inspect every major section.
+3. Verify all existing routes.
+4. Test the waitlist form.
+5. Test navigation and anchor links.
+6. Check Lenis and GSAP synchronisation.
+7. Test the monogram introduction.
+8. Check all imported component functionality.
+9. Inspect console errors.
+10. Inspect network errors and missing assets.
+11. Test all specified screen widths.
+12. Test reduced-motion mode.
+13. Verify that the final bundle does not contain unnecessary heavy dependencies.
+
+If available, use browser screenshots at desktop and mobile widths.
+
+Do not stop after writing code.
+
+Actually run the site and visually inspect the result.
+
+At the end, provide a concise implementation report containing:
+- Components integrated.
+- Source libraries used.
+- Components deliberately omitted and why.
+- Dependencies added.
+- Performance optimisations.
+- Files modified.
+- Existing functionality verified.
+- Remaining issues, if any.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+The website must feel like a premium, carefully engineered financial software experience.
+
+The hero should be cinematic.
+
+Typography should feel alive.
+
+The navigation should feel tactile.
+
+The product showcase should be immersive.
+
+Feature interactions should be meaningful.
+
+Financial data visualisations should feel precise.
+
+Liquid glass should be restrained and sophisticated.
+
+Scroll transitions should feel natural.
+
+The site must remain exceptionally fast and usable on mobile.
+
+Do not confuse visual complexity with design quality.
+
+**Make Mergin feel like a premium product, not an animation showcase.**
+
+MERGIN.
+
+Finance, without the noise.

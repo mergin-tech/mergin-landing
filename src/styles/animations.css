@@ -1,0 +1,115 @@
+/* React Bits monochromatic motion keyframes & restrained tactile utilities */
+
+@keyframes mergin-shiny-sweep {
+  0% {
+    background-position: 140% 50%;
+  }
+  100% {
+    background-position: -40% 50%;
+  }
+}
+
+.mergin-shiny-dark {
+  color: #b5b5b5;
+  background: linear-gradient(
+    115deg,
+    #8c8c8c 35%,
+    #ffffff 50%,
+    #8c8c8c 65%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: mergin-shiny-sweep 5.5s linear infinite;
+}
+
+.mergin-shiny-light {
+  color: #686868;
+  background: linear-gradient(
+    115deg,
+    #787878 35%,
+    #0a0a0a 50%,
+    #787878 65%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: mergin-shiny-sweep 5.5s linear infinite;
+}
+
+/* Subtle glare sweep for CTA buttons and preview panels */
+.mergin-glare-target {
+  position: relative;
+  overflow: hidden;
+}
+
+.mergin-glare-beam {
+  position: absolute;
+  inset: -40%;
+  width: 45%;
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 80%
+  );
+  transform: translateX(-180%) skewX(-18deg);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 20;
+}
+
+.mergin-glare-target:hover .mergin-glare-beam {
+  transform: translateX(360%) skewX(-18deg);
+}
+
+.mergin-glare-dark .mergin-glare-beam {
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(10, 10, 10, 0.085) 50%,
+    transparent 80%
+  );
+}
+
+/* Restrained architectural link underline */
+.mergin-link-underline {
+  position: relative;
+}
+
+.mergin-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mergin-link-underline:hover::after,
+.mergin-link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mergin-shiny-dark,
+  .mergin-shiny-light {
+    animation: none;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  .mergin-glare-beam {
+    display: none;
+  }
+
+  .mergin-link-underline::after {
+    transition: none;
+  }
+}
