@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { computeMonogramHandoffTransform, getIntroPreset } from './introGeometry';
+import { computeMonogramHandoffTransform, getIntroPreset } from './introGeometry.ts';
 
 test('getIntroPreset scales layers, perspective, and size cleanly across viewports', () => {
   const mobile = getIntroPreset(390);
