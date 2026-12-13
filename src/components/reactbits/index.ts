@@ -6,7 +6,6 @@ export { FluidImageReveal } from './FluidImageReveal.tsx';
 export { GlareHover } from './GlareHover.tsx';
 export { GlassSurface } from './GlassSurface.tsx';
 export { ScrollFloat } from './ScrollFloat.tsx';
-export { ScrollTiltedGrid } from './ScrollTiltedGrid.tsx';
 export { ShinyText } from './ShinyText.tsx';
 export { SpotlightCard } from './SpotlightCard.tsx';
 export { TiltedCard } from './TiltedCard.tsx';

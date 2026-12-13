@@ -14,12 +14,11 @@ import {
   AnimatedContent,
   BlurText,
   GlareHover,
-  ScrollTiltedGrid,
   SpotlightCard,
   TiltedCard,
 } from '../reactbits/index.ts';
 
-const SCROLL_STORY_TAB_IDS = ['overview', 'invoices', 'cash-flow', 'copilot'] as const;
+const SCROLL_STORY_TAB_IDS = PRODUCT_SCREEN_TABS.map((tab) => tab.id);
 
 export function ProductShowcaseSection() {
   const [activeTabId, setActiveTabId] = useState<string>('overview');
@@ -32,7 +31,6 @@ export function ProductShowcaseSection() {
   const frameRef = useRef<HTMLDivElement>(null);
   const lastAutoIndexRef = useRef<number>(-1);
   const manualLockedRef = useRef<boolean>(false);
-  const galleryLockUntilRef = useRef<number>(0);
 
   const activeTab =
     PRODUCT_SCREEN_TABS.find((t) => t.id === activeTabId) ?? PRODUCT_SCREEN_TABS[0];
@@ -70,7 +68,7 @@ export function ProductShowcaseSection() {
         ScrollTrigger.create({
           trigger: stageEl,
           start: 'top 88px',
-          end: '+=960',
+          end: `+=${SCROLL_STORY_TAB_IDS.length * 240}`,
           pin: true,
           scrub: 0.4,
           invalidateOnRefresh: true,
@@ -82,20 +80,16 @@ export function ProductShowcaseSection() {
             );
             if (nextIndex !== lastAutoIndexRef.current) {
               lastAutoIndexRef.current = nextIndex;
-              if (!manualLockedRef.current && Date.now() > galleryLockUntilRef.current) {
+              if (!manualLockedRef.current) {
                 setActiveTabId(SCROLL_STORY_TAB_IDS[nextIndex]);
               }
             }
           },
           onLeave: () => {
-            if (Date.now() > galleryLockUntilRef.current) {
-              manualLockedRef.current = false;
-            }
+            manualLockedRef.current = false;
           },
           onEnterBack: () => {
-            if (Date.now() > galleryLockUntilRef.current) {
-              manualLockedRef.current = false;
-            }
+            manualLockedRef.current = false;
           },
         });
       });
@@ -108,12 +102,6 @@ export function ProductShowcaseSection() {
   const handleSelectTab = (tabId: string) => {
     manualLockedRef.current = true;
     setActiveTabId(tabId);
-  };
-
-  const handleSelectFromGallery = (tabId: string) => {
-    galleryLockUntilRef.current = Date.now() + 1400;
-    handleSelectTab(tabId);
-    stageRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
 
   return (
@@ -315,12 +303,6 @@ export function ProductShowcaseSection() {
           </div>
           </div>
         </div>
-
-        {/* Scroll Tilted Multi-Screen Perspective Gallery */}
-        <ScrollTiltedGrid
-          activeTabId={activeTab.id}
-          onSelectScreen={handleSelectFromGallery}
-        />
       </div>
     </section>
   );

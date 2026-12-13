@@ -78,8 +78,8 @@ export function Navbar({ onNavigate, introVisible = true }: NavbarProps) {
     ? `max-w-[1160px] mx-auto rounded-2xl px-4 sm:px-5 h-14 ${
         isDarkSurface ? 'glass-nav-dark' : 'glass-nav-light'
       }`
-    : `max-w-[1440px] mx-auto px-5 sm:px-8 h-16 border-b ${
-        isDarkSurface ? 'border-white/10 bg-transparent' : 'border-[#E6E6E6] bg-white/80 backdrop-blur-sm'
+    : `max-w-[1440px] mx-auto px-5 sm:px-8 h-16 border-b backdrop-blur-xl ${
+        isDarkSurface ? 'border-white/10 bg-[#0A0A0A]/55' : 'border-[#E6E6E6] bg-white/70'
       }`;
 
   const linkColorClass = isDarkSurface
