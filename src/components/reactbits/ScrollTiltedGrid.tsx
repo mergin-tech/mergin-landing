@@ -23,21 +23,21 @@ const GALLERY_COLUMNS: GalleryScreenItem[][] = [
       tabId: 'overview',
       label: '01 · Overview',
       title: 'Treasury snapshot',
-      screenshot: '/screenshots/dashboard.png',
+      screenshot: '/screenshots/dashboard.webp',
     },
     {
       id: 'gal-transactions',
       tabId: 'transactions',
       label: '03 · Transactions',
       title: 'Verified ledger',
-      screenshot: '/screenshots/transactions.png',
+      screenshot: '/screenshots/transactions.webp',
     },
     {
       id: 'gal-expenses',
       tabId: 'budgets',
       label: '04 · Expenses',
       title: 'Spend breakdown',
-      screenshot: '/screenshots/expenses.png',
+      screenshot: '/screenshots/expenses.webp',
     },
   ],
   [
@@ -46,21 +46,21 @@ const GALLERY_COLUMNS: GalleryScreenItem[][] = [
       tabId: 'invoices',
       label: '02 · Invoices',
       title: 'Invoice operations',
-      screenshot: '/screenshots/invoices.png',
+      screenshot: '/screenshots/invoices.webp',
     },
     {
       id: 'gal-cash-flow',
       tabId: 'cash-flow',
       label: '05 · Cash Flow',
       title: 'Liquidity scenarios',
-      screenshot: '/screenshots/cash-flow.png',
+      screenshot: '/screenshots/cash-flow.webp',
     },
     {
       id: 'gal-invoice-detail',
       tabId: 'invoices',
       label: '02B · Reconciliation',
       title: 'Payment timeline',
-      screenshot: '/screenshots/invoice-detail.png',
+      screenshot: '/screenshots/invoice-detail.webp',
     },
   ],
   [
@@ -69,21 +69,21 @@ const GALLERY_COLUMNS: GalleryScreenItem[][] = [
       tabId: 'budgets',
       label: '04 · Budgets',
       title: 'Category limits',
-      screenshot: '/screenshots/budgets.png',
+      screenshot: '/screenshots/budgets.webp',
     },
     {
       id: 'gal-sentinel',
       tabId: 'sentinel',
       label: '06 · Sentinel',
       title: 'Recurring charges',
-      screenshot: '/screenshots/sentinel.png',
+      screenshot: '/screenshots/sentinel.webp',
     },
     {
       id: 'gal-copilot',
       tabId: 'copilot',
       label: '07 · Copilot',
       title: 'Grounded reasoning',
-      screenshot: '/screenshots/copilot.png',
+      screenshot: '/screenshots/copilot.webp',
     },
   ],
 ];
@@ -235,6 +235,7 @@ export function ScrollTiltedGrid({
                       <img
                         src={item.screenshot}
                         alt={`MERGIN ${item.title} interface`}
+                        loading="lazy"
                         decoding="async"
                         className="w-full h-full object-cover object-top transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.025]"
                         referrerPolicy="no-referrer"

@@ -20,11 +20,16 @@ import { scrollToSection, useLenisGsap } from './hooks/useLenisGsap.ts';
 export default function App() {
   const lenisRef = useLenisGsap();
   const [introPhase, setIntroPhase] = useState<IntroPhase>(() => {
-    if (
-      typeof window !== 'undefined' &&
-      new URLSearchParams(window.location.search).get('autostart') === '1'
-    ) {
-      return 'ready';
+    if (typeof window !== 'undefined') {
+      if (new URLSearchParams(window.location.search).get('autostart') === '1') {
+        return 'ready';
+      }
+      // Repeat visits in the same tab skip the 2.6s intro animation.
+      try {
+        if (sessionStorage.getItem('mergin-intro-seen') === '1') return 'ready';
+      } catch {
+        /* storage blocked: show the intro */
+      }
     }
     return 'intro';
   });
@@ -53,6 +58,11 @@ export default function App() {
   }, []);
 
   const handleIntroComplete = useCallback(() => {
+    try {
+      sessionStorage.setItem('mergin-intro-seen', '1');
+    } catch {
+      /* storage blocked: intro will replay */
+    }
     setIntroPhase('ready');
   }, []);
 

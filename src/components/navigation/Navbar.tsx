@@ -114,8 +114,10 @@ export function Navbar({ onNavigate, introVisible = true }: NavbarProps) {
             className="inline-flex items-center shrink-0 focus-visible:outline-offset-4"
           >
             <img
-              src={isDarkSurface ? '/brand/mergin-logo-white.png' : '/brand/mergin-logo.png'}
+              src={isDarkSurface ? '/brand/mergin-logo-white.webp' : '/brand/mergin-logo.webp'}
               alt="MERGIN"
+              width={480}
+              height={102}
               className="h-5 sm:h-[21px] w-auto object-contain select-none transition-opacity duration-200"
               referrerPolicy="no-referrer"
             />

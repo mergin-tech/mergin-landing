@@ -39,12 +39,13 @@
   animation: mergin-shiny-sweep 5.5s linear infinite;
 }
 
-/* Subtle glare sweep for CTA buttons and preview panels */
+/* Positioning shell for preview panels */
 .mergin-glare-target {
   position: relative;
   overflow: hidden;
 }
 
+/* Glare sweep for CTA buttons */
 .mergin-glare-beam {
   position: absolute;
   inset: -40%;

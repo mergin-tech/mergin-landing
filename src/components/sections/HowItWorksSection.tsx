@@ -31,7 +31,7 @@ const WORKFLOW_STEPS: WorkflowStep[] = [
       'Manage your invoices, transactions, expenses and financial activity in one workspace.',
     screenLabel: 'Step 01 · Unified Ledger & Invoicing',
     screenTitle: 'Invoices & settled records in one structured system',
-    screenshot: '/screenshots/invoices.png',
+    screenshot: '/screenshots/invoices.webp',
     detailLine: 'Integer-cent invoices · Server-verified settlement · Searchable ledger',
   },
   {
@@ -41,7 +41,7 @@ const WORKFLOW_STEPS: WorkflowStep[] = [
       'Explore financial summaries, spending patterns, budgets and cash-flow scenarios.',
     screenLabel: 'Step 02 · Visibility & Liquidity Scenarios',
     screenTitle: 'Real balances alongside 7-day & 30-day cash-flow projections',
-    screenshot: '/screenshots/cash-flow.png',
+    screenshot: '/screenshots/cash-flow.webp',
     detailLine: 'Baseline vs Conservative (+10%) · Receivables separated cleanly',
   },
   {
@@ -51,7 +51,7 @@ const WORKFLOW_STEPS: WorkflowStep[] = [
       'Review recurring charges, inspect supporting evidence and ask the Finance Copilot questions about your numbers.',
     screenLabel: 'Step 03 · Sentinel & Grounded Copilot',
     screenTitle: 'Evidence-backed reasoning without guesswork or silent mutations',
-    screenshot: '/screenshots/copilot.png',
+    screenshot: '/screenshots/copilot.webp',
     detailLine: 'Deterministic TypeScript calculations · Full source row citations',
   },
 ];
@@ -249,6 +249,7 @@ export function HowItWorksSection() {
                         <img
                           src={step.screenshot}
                           alt={`MERGIN workflow step ${step.number} — ${step.title}`}
+                          loading="lazy"
                           decoding="async"
                           className="w-full h-full block object-cover object-top"
                           referrerPolicy="no-referrer"

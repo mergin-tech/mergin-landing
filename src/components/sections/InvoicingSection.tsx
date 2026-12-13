@@ -190,8 +190,8 @@ export function InvoicingSection() {
                           <img
                             src={
                               screenChoice === 'detail'
-                                ? '/screenshots/invoice-detail.png'
-                                : '/screenshots/create-invoice.png'
+                                ? '/screenshots/invoice-detail.webp'
+                                : '/screenshots/create-invoice.webp'
                             }
                             alt={
                               screenChoice === 'detail'
@@ -200,6 +200,8 @@ export function InvoicingSection() {
                             }
                             loading="lazy"
                             decoding="async"
+                            width={1440}
+                            height={900}
                             className="w-full h-auto block"
                             referrerPolicy="no-referrer"
                           />

@@ -274,8 +274,10 @@ export function HeroSection({
         <div className="max-w-4xl">
           <div ref={wordmarkRef} className="mb-8 sm:mb-10 flex flex-wrap items-center gap-x-4 gap-y-2">
             <img
-              src="/brand/mergin-logo-white.png"
+              src="/brand/mergin-logo-white.webp"
               alt="MERGIN"
+              width={480}
+              height={102}
               className="h-6 sm:h-7 w-auto object-contain"
               referrerPolicy="no-referrer"
             />

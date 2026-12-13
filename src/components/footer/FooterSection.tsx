@@ -42,8 +42,10 @@ export function FooterSection({ onNavigate }: FooterSectionProps) {
                 className="inline-block"
               >
                 <img
-                  src="/brand/mergin-logo.png"
+                  src="/brand/mergin-logo.webp"
                   alt="MERGIN"
+                  width={480}
+                  height={102}
                   className="h-6 w-auto object-contain"
                   referrerPolicy="no-referrer"
                 />

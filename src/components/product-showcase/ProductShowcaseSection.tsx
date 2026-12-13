@@ -258,6 +258,7 @@ export function ProductShowcaseSection() {
                             <img
                               src={tab.screenshot}
                               alt={`MERGIN ${tab.label} screen — ${tab.title}`}
+                              loading="lazy"
                               decoding="async"
                               onLoad={() => ScrollTrigger.refresh()}
                               className="w-full h-full block object-cover object-top"
